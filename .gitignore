@@ -1,0 +1,66 @@
+# ── Environment variables and API keys ──
+.env
+.env.*
+!.env.example
+
+# ── Python virtual environments ──
+.venv/
+venv/
+env/
+
+# ── Python cache and compiled files ──
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ── Downloaded audio and video files ──
+downloades/
+downloads/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.webm
+
+# ── ChromaDB and saved meeting data ──
+vector_db/
+chroma_db/
+*.sqlite3
+
+# ── AI model weights and cache ──
+.cache/
+models/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# ── Streamlit secrets ──
+.streamlit/secrets.toml
+
+# ── IDE and editor settings ──
+.vscode/
+.idea/
+
+# ── Logs and temporary files ──
+*.log
+*.tmp
+temp/
+tmp/
+
+# ── Testing and linting cache ──
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── Python build and distribution ──
+build/
+dist/
+*.egg-info/
+
+# ── Operating system files ──
+.DS_Store
+Thumbs.db
+desktop.ini
